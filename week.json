@@ -3,7 +3,7 @@
     "day": "Mon",
     "channel": "LinkedIn",
     "title": "The regular who stopped coming",
-    "body": "At closing, we used to count the loaves left on the rack. A regular pointed out what we couldn't see: she'd stopped coming because the rye was always gone by ten.\n\nFor two Saturdays, we kept a pencil beside the till. Every time someone asked for something we'd sold out of, we made a mark.\n\nWhat question would you add to tonight's closing routine?",
+    "body": "We thought about leftovers every night. Then a regular told us why she’d stopped coming.\n\nBy ten, the rye was always gone.\n\nSo for two Saturdays, we kept a pencil by the till. Every time someone asked for something we’d sold out of, we made a mark.\n\nTonight, ask your team: what did people want that we couldn’t sell them?",
     "source": [
       1,
       2,
@@ -27,10 +27,12 @@
     "day": "Wed",
     "channel": "Instagram",
     "title": "A sold-out log in four slides",
-    "body": "Slide 1: Put a pencil and scrap of paper beside the till.\n\nSlide 2: Write down the item when someone asks for it after it sells out.\n\nSlide 3: Add one mark per request.\n\nSlide 4: Total the marks by item. Circle one to test next week.\n\nSave this for your next counter shift.",
+    "body": "Slide 1: Sold out by ten?\n\nSlide 2: Leave a pencil by the till.\n\nSlide 3: One request, one mark.\n\nSlide 4: Pick one item to test.\n\nSave this for your next counter shift.",
     "source": [
+      2,
       3,
-      4
+      4,
+      7
     ]
   },
   {
@@ -47,10 +49,10 @@
   {
     "day": "Fri",
     "channel": "Short video",
-    "title": "Two questions for closing time",
-    "body": "[Pan across the bread rack]\nVoiceover: How many loaves are left?\n\n[Cut to the till]\nVoiceover: Now for the question the rack can't answer. What did people ask for after it was gone?\n\n[Close-up of a blank tally sheet]\nVoiceover: For two Saturdays, we made one mark for each request after a sellout.\n\n[On screen]\nAdd the second question to tonight's closing checklist.",
+    "title": "What the empty shelf can’t tell you",
+    "body": "[An empty shelf marked RYE]\nThe rye sold out by ten.\n\n[Move to the till]\nHow many requests did we miss? The shelf can’t tell you.\n\n[A pencil makes a mark beside RYE]\nFor two Saturdays, we made a mark each time someone asked for bread we’d sold out of.\n\n[End card]\nPrint the tally sheet. Try it for one shift.",
     "source": [
-      1,
+      2,
       3,
       4
     ]
@@ -70,7 +72,7 @@
     "day": "Sun",
     "channel": "Operator worksheet",
     "title": "From requests to reservations",
-    "body": "We haven't baked any extra rye yet. Next Saturday we'll test pickup reservations.\n\nYour shop\nItem: ___\nDates tracked: ___\nRequests after sellout: ___\nReservation test date: ___\nPickup orders placed: ___\nWhat would justify changing the bake? ___\n\nFill in your decision rule before you take the first reservation.",
+    "body": "Before the shift: choose one item and write down how many pickup orders would justify a larger batch.\n\nAt the till: note the sellout time. Make a mark for each request after that.\n\nOn reservation day: count confirmed orders separately. Did you reach your threshold?\n\nPrint a copy for the person opening tomorrow.",
     "source": [
       4,
       6,
