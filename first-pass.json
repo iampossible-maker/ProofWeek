@@ -1,0 +1,85 @@
+[
+  {
+    "day": "Mon",
+    "channel": "LinkedIn",
+    "title": "The regular who stopped coming",
+    "body": "At closing, we used to ask how many loaves were left.\n\nThen a regular told us she'd stopped coming. The rye was always gone by ten.\n\nFor two Saturdays, we kept a pencil and scrap of paper beside the till. We marked every request for a sold-out item. Rye got eleven marks.\n\nWe haven't baked an extra loaf yet.\n\nAt tonight's close, ask your counter team what customers wanted but couldn't buy.",
+    "source": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  {
+    "day": "Tue",
+    "channel": "X",
+    "title": "A tally isn't an order",
+    "body": "Eleven requests for sold-out rye across two Saturdays. Not eleven confirmed orders. Next Saturday we'll offer pickup reservations. What would you want to know before adding a loaf to your bake?",
+    "source": [
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "day": "Wed",
+    "channel": "Instagram",
+    "title": "A sold-out log in four slides",
+    "body": "Slide 1: Put a pencil and scrap of paper beside the till.\n\nSlide 2: Write down the item when someone asks for it after it sells out.\n\nSlide 3: Add one mark per request.\n\nSlide 4: Total the marks by item. We counted eleven for rye across two Saturdays.\n\nSave this for your next counter shift.",
+    "source": [
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "day": "Thu",
+    "channel": "Email",
+    "title": "Would they reserve the rye?",
+    "body": "We logged eleven requests for sold-out rye across two Saturdays. We haven't baked an extra loaf.\n\nNext Saturday we'll offer pickup reservations to see who actually orders.\n\nIf you're considering a similar test, settle one detail first: how long can your team hold a loaf on a busy day?\n\nReply with the pickup cutoff you'd use at your shop.",
+    "source": [
+      5,
+      6,
+      7
+    ]
+  },
+  {
+    "day": "Fri",
+    "channel": "Short video",
+    "title": "Two questions for closing time",
+    "body": "[Pan across the bread rack]\nVoiceover: How many loaves are left?\n\n[Cut to the till]\nVoiceover: Now for the question the rack can't answer. What did people ask for after it was gone?\n\n[Close-up of eleven pencil marks]\nVoiceover: At our bakery, that's eleven requests for rye across two Saturdays.\n\n[On screen]\nAdd the second question to tonight's closing checklist.",
+    "source": [
+      1,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "day": "Sat",
+    "channel": "Community poll",
+    "title": "Which sellout would you track first?",
+    "body": "A regular stopped coming to our bakery because the rye was always gone by ten. If you could track requests for just one sold-out item at your counter, which would you pick?\n\nA. Everyday loaf\nB. Specialty bread\nC. Breakfast pastry\nD. Weekend special\n\nVote for the one you'd put at the top of your tally sheet.",
+    "source": [
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "day": "Sun",
+    "channel": "Operator worksheet",
+    "title": "From requests to reservations",
+    "body": "Our starting point: eleven requests for sold-out rye across two Saturdays. Pickup reservations are the next test.\n\nYour shop\nItem: ___\nDates tracked: ___\nRequests after sellout: ___\nReservation test date: ___\nPickup orders placed: ___\nWhat would justify changing the bake? ___\n\nFill in your decision rule before you take the first reservation.",
+    "source": [
+      4,
+      5,
+      6,
+      7
+    ]
+  }
+]
